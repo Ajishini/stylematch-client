@@ -45,13 +45,13 @@ Follow these steps to run the project locally.
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/Ajishini/stylematch.git
+git clone https://github.com/Ajishini/stylematch-client.git
 ```
 
 **2. Navigate to the project folder**
 
 ```bash
-cd stylematch
+cd stylematch-client
 ```
 
 **3. Install dependencies**
