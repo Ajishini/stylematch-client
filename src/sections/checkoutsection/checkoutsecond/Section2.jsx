@@ -108,10 +108,15 @@ const Section2 = () => {
             }
 
             const res = await createOrder(contactDetails, shippingAddress);
-            console.log("**************")
-            console.log(res);
+            console.log("New order response:", res);
 
-                if (res && res.success) {
+                if (res && res.success && res.data) {
+
+                    // Save only the newly created order
+                    localStorage.setItem(
+                        "stylematch-order",
+                        JSON.stringify(res.data)
+                    );
 
                 navigate(`/payment/${res.data._id}`, {
                     state: {

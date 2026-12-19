@@ -4,10 +4,11 @@ const BASE_URL = process.env.REACT_APP_BASE_URL;
 
 const createUser = async (user) => {
     try {
-        console.log(BASE_URL);
         const res = await axios.post(BASE_URL + "/users/signup", user);
 
         localStorage.setItem("token", res.data.token);
+
+        return res.data;
     }
     catch (err) {
         console.log(err);
@@ -16,10 +17,11 @@ const createUser = async (user) => {
 
 const loginUser = async (user) => {
     try {
-        console.log(BASE_URL);
         const res = await axios.post(BASE_URL + "/users/login", user);
 
         localStorage.setItem("token", res.data.token);
+
+        return res.data;
     }
     catch (err) {
         console.log(err);
@@ -233,7 +235,7 @@ const findOrderById = async (orderId) => {
     try {
         const token = localStorage.getItem("token");
 
-        const res = await axios.get(BASE_URL + "/orders" + orderId, {
+        const res = await axios.get(BASE_URL + "/orders/" + orderId, {
             headers: {
                 Authorization: "Bearer " + token
             }
