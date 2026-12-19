@@ -1,7 +1,7 @@
 import React from "react";
 import { ArrowDown } from "lucide-react";
 import "./Section1.css";
-import contactBanner from "../../../assets/images/image4.png";
+import contactBanner from "../../../assets/images/contact.png";
 
 const Section1 = () => {
   const scrollToContact = () => {

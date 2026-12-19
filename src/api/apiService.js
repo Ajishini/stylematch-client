@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const BASE_URL = process.env.BASE_URL;
+const BASE_URL = process.env.REACT_APP_BASE_URL;
 
 const createUser = async (user) => {
     try {
@@ -221,8 +221,8 @@ const findOrder = async () => {
             }
         });
 
-        console.log(res);
-        return res;
+        console.log(res.data.data);
+        return res.data.data;
     }
     catch (err) {
         console.log(err);

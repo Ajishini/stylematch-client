@@ -1,4 +1,3 @@
-
 import React from "react";
 import { LockKeyhole, ChevronRight } from "lucide-react";
 import "./Section1.css";

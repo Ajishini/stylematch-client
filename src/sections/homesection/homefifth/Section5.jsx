@@ -49,12 +49,6 @@ const Section5 = () => {
           ))}
         </div>
 
-        {/* <Link to="/style-finder" className="style-discovery-button" >
-          <Sparkles size={16} />
-          Find My Style
-          <ArrowRight size={17} />
-        </Link> */}
-
         <div className="style-discovery-background">
           STYLE
         </div>

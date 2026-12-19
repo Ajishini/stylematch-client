@@ -3,59 +3,59 @@ import ProfileLogin from "../../sections/profilesection/profilelogin/ProfileLogi
 import ProfileDashboard from "../../sections/profilesection/profiledashboard/ProfileDashboard";
 import { createUser, loginUser } from "../../api/apiService";
 
-import {useNavigate} from "react-router-dom"
-
 const Profile = ({ onLogin, onLogout }) => {
-  const navigate = useNavigate();
-  const [isLoggedIn, setIsLoggedIn] = useState(
-    localStorage.getItem("stylematchLoggedIn") === "true"
-  );
 
-  const handleLogin = async(userData, mode) => {
-    // console.log(userData);
-    // console.log(mode);
-    try{
-      if(mode === "signup") {
-        await createUser(userData);
-        navigate('/');
-      }
+    const [isLoggedIn, setIsLoggedIn] = useState(
+        localStorage.getItem("stylematchLoggedIn") === "true"
+    );
 
-      if(mode === "login") {
-        await loginUser(userData);
-        navigate("/");
-      }
-    }
-    catch(err){
-      console.log(err);
-    }
+    const handleLogin = async (userData, mode) => {
+        try {
+            if (mode === "signup") {
+                await createUser(userData);
+                alert("Account created successfully. Please sign in.");
+                return;
+            }
 
+            if (mode === "login") {
+                await loginUser(userData);
 
-    // localStorage.setItem("stylematchLoggedIn", "true");
-    // setIsLoggedIn(true);
+                localStorage.setItem("stylematchLoggedIn", "true");
+                setIsLoggedIn(true);
 
-    // if (onLogin) {
-    //   onLogin();
-    // }
-  };
+                if (onLogin) {
+                    onLogin();
+                }
+            }
+        } catch (err) {
+            console.log(err);
+            alert(
+                err.response?.data?.message || "Authentication failed. Please try again."
+            );
+        }
+    };
 
-  const handleLogout = () => {
-    localStorage.removeItem("stylematchLoggedIn");
-    setIsLoggedIn(false);
+    const handleLogout = () => {
+        localStorage.removeItem("stylematchLoggedIn");
+        localStorage.removeItem("token");
+        localStorage.removeItem("stylematch-user");
 
-    if (onLogout) {
-      onLogout();
-    }
-  };
+        setIsLoggedIn(false);
 
-  return (
-    <div>
-      {!isLoggedIn ? (
-        <ProfileLogin onLogin={handleLogin} />
-      ) : (
-        <ProfileDashboard onLogout={handleLogout} />
-      )}
-    </div>
-  );
+        if (onLogout) {
+            onLogout();
+        }
+    };
+
+    return (
+        <div>
+            {!isLoggedIn ? (
+                <ProfileLogin onLogin={handleLogin} />
+            ) : (
+                <ProfileDashboard onLogout={handleLogout} />
+            )}
+        </div>
+    );
 };
 
 export default Profile;

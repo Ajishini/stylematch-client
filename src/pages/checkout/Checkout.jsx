@@ -5,8 +5,8 @@ import Section2 from '../../sections/checkoutsection/checkoutsecond/Section2'
 const Checkout = () => {
   return (
     <div>
-        <Section1/>
-        <Section2/>
+      <Section1/>
+      <Section2/>
     </div>
   )
 }

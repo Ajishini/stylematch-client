@@ -25,9 +25,7 @@ const Category = ({ categories = [] }) => {
           <Link key={item._id} to={`/shop?category=${item._id}`} className="home-category-card" >
             <div className="home-category-image">
               <img src={item.image} alt={item.name} onError={() => {
-    console.log("Category image failed:", item.name, item.image);
-  }}
-/>
+                console.log("Category image failed:", item.name, item.image) }} />
 
               <div className="home-category-overlay"></div>
 

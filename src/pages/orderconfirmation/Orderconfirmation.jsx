@@ -5,8 +5,8 @@ import Section2 from "../../sections/orderconfirmationsection/confirmationsecond
 const Orderconfirmation = () => {
   return (
     <div>
-        <Section1/>
-        <Section2/>
+      <Section1/>
+      <Section2/>
     </div>
   );
 };

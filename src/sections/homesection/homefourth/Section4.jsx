@@ -2,10 +2,10 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 import "./Section4.css";
-import lookImage from "../../../assets/images/image1.png";
-import topImage from "../../../assets/images/image9.jpg";
-import bagImage from "../../../assets/images/image2.png";
-import shoeImage from "../../../assets/images/image3.png";
+import lookImage from "../../../assets/images/outfit.png";
+import topImage from "../../../assets/images/top.jpg";
+import bagImage from "../../../assets/images/bag.png";
+import shoeImage from "../../../assets/images/shoe.png";
 
 const Section4 = () => {
   return (

@@ -25,7 +25,10 @@ const Section3 = ({
       </div>
 
       <div className="home-product-grid">
-        {products.slice(0, 4).map((product) => (
+        {products.slice(0, 4).map((product) => {
+          console.log("Product image:", product.image);
+
+          return(
           <div className="home-product-card" key={product._id} >
             <Link to={`/product/${product._id}`} className="home-product-image" >
               <img src={product.image} alt={product.name} />
@@ -82,7 +85,8 @@ const Section3 = ({
               </div>
             </Link>
           </div>
-        ))}
+          );
+        })}
       </div>
     </section>
   );

@@ -41,8 +41,6 @@ const Section2 = () => {
         fetchCart();
     }, []);
 
-    
-
     const handleChange = (event) => {
         const { name, value } = event.target;
         setFormData((previous) => ({
@@ -268,69 +266,6 @@ const Section2 = () => {
                                 </div>
                             </div>
                         </div>
-
-                        {/* <div className="checkout-card">
-                            <div className="checkout-card-heading">
-                                <div className="checkout-step-number">03</div>
-
-                                <div>
-                                    <span>DELIVERY METHOD</span>
-                                    <h2>
-                                        Choose your <em>delivery.</em>
-                                    </h2>
-                                </div>
-                            </div>
-
-                            <div className="delivery-options">
-                                <label className={`delivery-option ${deliveryMethod === "standard" ? "selected" : ""}`}>
-                                    <input
-                                        type="radio"
-                                        name="deliveryMethod"
-                                        value="standard"
-                                        checked={deliveryMethod === "standard"}
-                                        onChange={(event) => setDeliveryMethod(event.target.value)}
-                                    />
-
-                                    <div className="delivery-radio"></div>
-
-                                    <div className="delivery-icon">
-                                        <Truck size={20} />
-                                    </div>
-
-                                    <div className="delivery-info">
-                                        <strong>Standard Delivery</strong>
-                                        <span>3–5 business days</span>
-                                    </div>
-
-                                    <div className="delivery-price">
-                                        {subtotal >= 999 ? "FREE" : "₹99"}
-                                    </div>
-                                </label>
-
-                                <label className={`delivery-option ${deliveryMethod === "express" ? "selected" : ""}`}>
-                                    <input
-                                        type="radio"
-                                        name="deliveryMethod"
-                                        value="express"
-                                        checked={deliveryMethod === "express"}
-                                        onChange={(event) => setDeliveryMethod(event.target.value)}
-                                    />
-
-                                    <div className="delivery-radio"></div>
-
-                                    <div className="delivery-icon">
-                                        <Package size={20} />
-                                    </div>
-
-                                    <div className="delivery-info">
-                                        <strong>Express Delivery</strong>
-                                        <span>1–2 business days</span>
-                                    </div>
-
-                                    <div className="delivery-price">₹199</div>
-                                </label>
-                            </div>
-                        </div> */}
                     </div>
 
                     <aside className="checkout-summary">
@@ -420,52 +355,3 @@ const Section2 = () => {
 };
 
 export default Section2;
-
-// const handlePlaceOrder = async (event) => {
-//     event.preventDefault();
-
-//     if (cartItems.length === 0) {
-//         alert("Your cart is empty.");
-//         navigate("/shop");
-//         return;
-//     }
-
-//     if (!orderId) {
-//         alert("Order ID not found. Please complete checkout again.");
-//         navigate("/checkout");
-//         return;
-//     }
-
-//     if (!validatePayment()) {
-//         return;
-//     }
-
-//     try {
-//         // COD is not a completed payment.
-//         if (paymentMethod !== "cod") {
-//             const res = await updatePaymentStatus(orderId);
-
-//             if (!res || !res.success) {
-//                 alert(res?.message || "Payment update failed.");
-//                 return;
-//             }
-//         }
-
-//         alert(
-//             paymentMethod === "cod"
-//                 ? "Order placed successfully. Pay when delivered."
-//                 : "Payment successful!"
-//         );
-
-//         navigate("/order-confirmation", {
-//             state: {
-//                 order: location.state?.order,
-//                 paymentMethod
-//             }
-//         });
-
-//     } catch (err) {
-//         console.log("Payment Error:", err);
-//         alert("Something went wrong.");
-//     }
-// };
