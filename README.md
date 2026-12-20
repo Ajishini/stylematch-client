@@ -1,6 +1,6 @@
 # 👗 StyleMatch – Fashion E-commerce Website
 
-🔗 **Live Demo:** [Visit StyleMatch](https://stylematch-git-main-developpp.vercel.app/)
+🔗 **Live Demo:** [Visit StyleMatch](https://stylematch-client-5aqg.vercel.app/)
 
 StyleMatch is a fashion e-commerce website developed using React.js. It allows users to explore clothing and accessories for women, search and filter products, manage their cart and wishlist, and discover matching outfit suggestions.
 
