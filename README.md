@@ -104,7 +104,7 @@ My work focused on building the user interface, product browsing experience, sea
 
 ## 🔗 Project Links
 
-- **Live Website:** [StyleMatch on Vercel](https://stylematch-git-main-developpp.vercel.app/)
+- **Live Website:** [StyleMatch on Vercel](https://stylematch-client-5aqg.vercel.app/)
 - **Source Code:** [StyleMatch on GitHub](https://github.com/Ajishini/stylematch)
 
 ---
