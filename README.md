@@ -76,7 +76,7 @@ Open the local URL displayed in your terminal.
 
 StyleMatch is deployed using Vercel.
 
-🔗 **Live Website:** https://stylematch-git-main-developpp.vercel.app/
+🔗 **Live Website:** https://stylematch-client-5aqg.vercel.app/
 
 The project can be accessed directly through the live demo without installing it locally.
 
